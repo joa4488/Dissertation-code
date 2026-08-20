@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA full
+
+NOTE: Processing inline DATALINES (32 lines)
+
+NOTE: Read 32 rows from DATALINES.
+NOTE: Wrote full (32 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=full
+
+NOTE: Read 32 rows from full.
+NOTE: Wrote full (32 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset summary1 has 8 observations and 26 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset Summary2 has 4 observations and 31 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA summary3
+
+ERROR: check the assumptions corr=        0.15 n=50 mdiff=0 sd=6 trt=0
+ERROR: check the assumptions corr=        0.15 n=50 mdiff=0 sd=6 trt=1
+ERROR: check the assumptions corr=        0.30 n=50 mdiff=0 sd=6 trt=0
+ERROR: check the assumptions corr=        0.30 n=50 mdiff=0 sd=6 trt=1
+
+NOTE: Read 4 rows from summary2.
+NOTE: Wrote summary3 (4 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=summary3
+
+NOTE: PROC PRINT completed: 4 observations printed, 23 variables

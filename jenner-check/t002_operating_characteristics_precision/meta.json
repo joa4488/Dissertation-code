@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_operating_characteristics_precision",
+  "source_file": "04_Operating Characteristics.sas",
+  "source_blob_sha": "e807300aee4802a41ff35fb086beb49015d519e0",
+  "source_commit": "7d1f9ca8458007b06fd3baa58033e562b7eb09de",
+  "notes": "The 'Merge convergence status with Power dataset' section through the first %prec(...) invocation loop and the emp_ci consolidation step. The %conc macro's 20-dataset libname 'in' collection (reading PROC MIXED's own ODS OUTPUT datasets from a prior modeling run) is replaced with two small inline DATALINES blocks (power0, cs) shaped like %conc's own output, so the merge/precision/empirical-CI logic runs against representative data without needing a full upstream PROC MIXED run. Exercises PROC UNIVARIATE, PROC MEANS with several BY-variable combinations, MERGE, numbered dataset-range concatenation (set emp_ci1-emp_ci3), and string building for a summary table."
+}

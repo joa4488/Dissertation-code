@@ -1,0 +1,80 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA full_30
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote full_30 (10 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=full_30
+
+NOTE: Read 10 rows from full_30.
+NOTE: Wrote full_30 (10 rows, 12 columns).
+NOTE: TAGSORT option acknowledged.
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=full_30
+
+NOTE: Created 50 rows.
+NOTE: Output written to /tmp/work/r_0ad0164d418645e7b3376106fa8cbbd8/work/9df82e85-6623-4841-85f0-dcad0cbc0753/m1.avro.
+NOTE: DATA m1r
+
+
+NOTE: Read 50 rows from m1.
+NOTE: Wrote m1r (50 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA m2
+
+
+NOTE: Read 50 rows from m1r.
+NOTE: Wrote m2 (50 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=m2
+
+NOTE: Read 50 rows from m2.
+NOTE: Wrote m2 (50 rows, 11 columns).
+NOTE: TAGSORT option acknowledged.
+NOTE: PROC SORT statement used.
+WARNING: Apparent symbolic reference ERR not resolved.
+NOTE: DATA _null_
+
+
+NOTE: Read 50 rows from m2.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MIXED data=m2
+
+NOTE: PROC MIXED data=_mixed_by_temp_0.3_110_0_6_1
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: chg ~ base + C(avisitn) + C(trt) + C(trt):C(avisitn)
+NOTE: Group variable: None
+NOTE: Estimation method: REML (reml=True)
+NOTE: Repeated covariance structure: TYPE=UN
+NOTE: Using GEE for covariance structure: UN
+NOTE: Direct REML for UN: converged=True, nll=34.3727
+NOTE: Direct REML UN: 16 cov params, LL=-63.5267
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: PROC MIXED data=m2
+
+NOTE: PROC MIXED data=_mixed_by_temp_0.3_110_0_6_1
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: chg ~ base + avisitn + C(trt) + C(trt):avisitn
+NOTE: Group variable: usubjid
+NOTE: Estimation method: REML (reml=True)
+NOTE: Results written to: ./ods_output/mixed_results.json
+NOTE: ODS plot written: mixed_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: mixed_residual_histogram_panel.spec.json
+NOTE: ODS plot written: mixed_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: mixed_qq_plot.spec.json
+NOTE: ODS plot written: mixed_diagnostics.spec.json
+NOTE: PROC MIXED ODS Graphics generated.
