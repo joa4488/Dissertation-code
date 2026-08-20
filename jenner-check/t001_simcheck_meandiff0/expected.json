@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T14:55:00Z",
+  "_captured_run_id": "r_75eb12ba8c6b4c0286dbfaf46d85e759",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote full (32 rows, 12 columns).",
+    "NOTE: Output dataset summary1 has 8 observations and 26 variables.",
+    "NOTE: Output dataset Summary2 has 4 observations and 31 variables.",
+    "NOTE: Wrote summary3 (4 rows, 23 columns)."
+  ],
+  "log_does_not_contain": ["[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

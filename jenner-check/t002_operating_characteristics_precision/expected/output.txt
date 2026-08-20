@@ -1,0 +1,11 @@
+
+  Obs    MODEL  MISDATA                  var           level       BIAS_MEAN  width                     prob
+    1  mmrm_ar           Model                MMRM_AR              8.1640625  4.463    4.46 ( -0.75;   3.71)
+    2  slope             Model                SLOPE            -4.7135416667   4.05    4.05 ( -0.79;   3.26)
+    3  mmrm_ar  full     Missingness * Model  FULL * MMRM_AR  -32.2604166667  3.965    3.97 ( -0.75;   3.22)
+    4  slope    full     Missingness * Model  FULL * SLOPE        -13.609375    2.8    2.80 ( -0.79;   2.01)
+    5  mmrm_ar  mcar     Missingness * Model  MCAR * MMRM_AR   48.5885416667  2.587    2.59 (  1.13;   3.71)
+    6  slope    mcar     Missingness * Model  MCAR * SLOPE      4.1822916667  3.632    3.63 ( -0.37;   3.26)
+    7  mmrm_ar           Model * Sample Size  MMRM_AR * 50         8.1640625  4.463    4.46 ( -0.75;   3.71)
+    8  slope             Model * Sample Size  SLOPE * 50       -4.7135416667   4.05    4.05 ( -0.79;   3.26)
+

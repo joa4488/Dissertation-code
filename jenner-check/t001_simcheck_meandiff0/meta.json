@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_simcheck_meandiff0",
+  "source_file": "02_Simulation Data Checks.sas",
+  "source_blob_sha": "e4ac74b639b82e0c1346c1174bdeaf3d6081cf83",
+  "source_commit": "7d1f9ca8458007b06fd3baa58033e562b7eb09de",
+  "notes": "The %simcheck macro's meandiff_=0 branch: proc import of the simulated MMRM dataset replaced with a 32-row inline DATALINES sample (2 corr levels x 2 treatment arms x 2 sims x 4 subjects, baseline + 5 visits), then the macro body (proc sort, two proc means summarizations, and the assumption-check data step) runs unmodified. 'meandiff' renamed to 'mdiff' only because Jenner's lexer currently rejects that exact identifier globally (see EastAgile/jenner-language regression coverage). The mock data's sample std naturally diverges from the nominal sd=6, so the script's own designed 'ERROR: check the assumptions' branch fires for all 4 scenarios -- genuine script logic, not a Jenner defect."
+}

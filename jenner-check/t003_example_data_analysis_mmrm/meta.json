@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_example_data_analysis_mmrm",
+  "source_file": "Example Data Analysis.sas",
+  "source_blob_sha": "bdddcd520087f138ed7588a697c35e3540154468",
+  "source_commit": "7d1f9ca8458007b06fd3baa58033e562b7eb09de",
+  "notes": "The script's full pipeline: proc import replaced with a 10-subject inline DATALINES sample (2 treatment arms x 5 subjects, baseline + 5 visits), then proc sort/transpose, a data-step reshape, and both PROC MIXED models (UN covariance with solution/lsmeans/diff/cl, and a random-slope model with group=trt) run unmodified. The single 'set ds(rename=...); by ... <renamed var>;' step is split into two data steps (rename, then BY-group first./last. logic) as a mechanical workaround for a live-engine defect in that exact pattern (see EastAgile/jenner-language regression coverage) -- no values or model logic changed. The pre-existing unresolved '&err' macro reference in the assumption-check PUT statement is the original script's own minor issue (the macro variable is never defined anywhere in the source) and is left as-is."
+}
